@@ -1,0 +1,6 @@
+config.json
+*.html
+__pycache__/
+eod.log
+.DS_Store
+.venv/

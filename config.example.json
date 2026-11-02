@@ -1,0 +1,17 @@
+{
+  "reportName": "End of Day Report",
+  "brand": "Reports",
+  "timezone": "America/Chicago",
+  "locations": [
+    {"name": "Downtown", "merchantId": "", "consumerKey": "", "consumerSecret": ""},
+    {"name": "Uptown",   "merchantId": "", "consumerKey": "", "consumerSecret": ""}
+  ],
+  "email": {
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": 587,
+    "user": "your.reports.account@gmail.com",
+    "password": "<gmail app password>",
+    "sender": "Daily Reports <your.reports.account@gmail.com>",
+    "recipients": ["owner@example.com", "manager@example.com"]
+  }
+}
