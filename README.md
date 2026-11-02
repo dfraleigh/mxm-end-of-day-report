@@ -12,6 +12,10 @@ Each run pulls payments live from every location and sends one HTML email with:
 
 If one location's API call fails, its row shows the error and the rest of the email still goes out.
 
+![Sample report email with fictional data](docs/sample-email.png)
+
+Sample with fictional data ([HTML version](docs/sample-email.html)).
+
 ## Quick start
 
 Requires Python 3.9 or newer.

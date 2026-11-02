@@ -4,3 +4,4 @@ __pycache__/
 eod.log
 .DS_Store
 .venv/
+!docs/sample-email.html
