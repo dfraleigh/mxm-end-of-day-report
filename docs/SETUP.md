@@ -52,7 +52,10 @@ A separate account just for sending reports is a good idea.
 Each location is its own MX Merchant account and needs three values:
 `consumerKey`, `consumerSecret` and `merchantId`.
 
-1. Create an API key (consumer key and secret) for each location in your MX Merchant account. If you can't find the option, ask your MX Merchant or Priority representative.
+> **Security:** These are full-access keys into your MX Merchant vault. Treat them like a username
+> and password. Don't write them down, share them, or put them anywhere public, such as GitHub.
+
+1. Create a key for each location. In MX Merchant, go to **Settings > Applications/API** and click **Add Application**. Give the keys a name and description you'll remember. This gives you the consumer key and secret.
 2. Copy the secret exactly. Secrets often end in `=`, and that character is part of the value. One character wrong or extra gives a 401 error.
 3. Look up the merchant ID. This returns the most recent payment, and `merchantId` appears in the result. The account needs at least one payment.
 

@@ -55,7 +55,7 @@ python eod_report.py --config other.json   # use a different config file
 | `email.sender` | The From line. |
 | `email.recipients` | List of addresses. All go on the To line of one email. |
 
-`config.json` holds live credentials and is ignored by git. Never commit it.
+`config.json` holds live credentials and is ignored by git. Never commit it. MX Merchant keys are full-access keys into your vault, so treat them like a username and password.
 
 ## How the numbers work
 
