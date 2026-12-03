@@ -158,10 +158,14 @@ Deactivate with `deactivate`.
 2. Edit `config.json`. Add one `locations` entry per MX Merchant account and fill in your email details. The [README](../README.md#configuration) explains each field.
 3. Preview without sending. On Windows use `.venv\Scripts\python` instead of `.venv/bin/python`:
    ```bash
-   .venv/bin/python eod_report.py --dry-run > preview.html
+   .venv/bin/python eod_report.py --dry-run --output preview.html
    ```
    Open `preview.html` in a browser and compare the totals with MX Merchant.
-4. Send a real one to confirm email works. Try it with only your own address in `recipients` first:
+4. Optional: run the offline unit tests (no API keys or email required):
+   ```bash
+   .venv/bin/python -m unittest test_eod_report.py
+   ```
+5. Send a real one to confirm email works. Try it with only your own address in `recipients` first:
    ```bash
    .venv/bin/python eod_report.py
    ```

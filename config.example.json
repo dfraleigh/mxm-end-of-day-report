@@ -2,6 +2,8 @@
   "reportName": "End of Day Report",
   "brand": "Reports",
   "timezone": "America/Chicago",
+  "batchLookbackDays": 7,
+  "settlementLagDays": 2,
   "locations": [
     {"name": "Downtown", "merchantId": "", "consumerKey": "", "consumerSecret": ""},
     {"name": "Uptown",   "merchantId": "", "consumerKey": "", "consumerSecret": ""}
